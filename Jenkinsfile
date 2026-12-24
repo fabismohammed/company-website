@@ -3,11 +3,11 @@ pipeline {
     agent none
 
     environment {
-        DOCKERHUB_USERNAME = 'DOCKERHUB_USERNAME'
-        DOCKERHUB_REPOSITORY = 'DOCKERHUB_REPOSITORY'
+        DOCKERHUB_USERNAME = 'fabismohammed'
+        DOCKERHUB_REPOSITORY = 'company-website'
         DOCKERHUB_CREDENTIAL_ID = 'DOCKERHUB_CREDENTIAL_ID'
 
-        GITHUB_REPOSITORY_URL = 'GITHUB_REPOSITORY_URL'
+        GITHUB_REPOSITORY_URL = 'https://github.com/fabismohammed/company-website.git'
 
         APP_NAME = 'company-website'
         IMAGE_TAG = "${BUILD_NUMBER}"
